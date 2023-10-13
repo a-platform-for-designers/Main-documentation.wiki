@@ -11,6 +11,9 @@
 [Вебинар по настройке CI/CD](https://disk.yandex.ru/i/VuL1g981BRJ2LA)
 
 [Вебинар План тестирования для QA](https://disk.yandex.ru/i/-TXdJpfxxHOmxQ)
+
+[Вебинар по Postman для SA)(https://disk.yandex.ru/i/IphJiDoH4ruBEA)
+
 ## О проекте:
 **Проект: Онлайн-платформа объединяющая графических дизайнеров, веб-дизайнеров, иллюстраторов и 3D-визуализаторов.**
 
