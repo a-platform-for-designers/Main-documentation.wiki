@@ -6,6 +6,7 @@
 
 5. [Figma(макет)](https://www.figma.com/file/FCilJnIgEBPeHHP5s2Gl73/%D0%A2%D0%B2%D0%BE%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0?type=design&node-id=355-6753&mode=design&t=76l7kqSXpCWBiHEM-0)
 6. [Mind map]
+7. [Глоссарий](https://docs.google.com/document/d/17YEeqnjxFyqpCU8exatW4OQTyGUF_bMlJlfweUQu820/edit)
 
 ## Вебинары:
 [Вебинар по работе с GitHub для команды фронтенд](https://disk.yandex.ru/d/oE2q4dWzfOY87A)
