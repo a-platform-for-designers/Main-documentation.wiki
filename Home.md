@@ -18,13 +18,13 @@
 [Вебинар по Postman для SA](https://disk.yandex.ru/i/IphJiDoH4ruBEA)
 
 ## Чек-листы:
-[Гайд для команды Frontend] (https://drive.google.com/file/d/182SEIS6hB2XNtIf73cnbXvNP2yV-BSPG/view?usp=drivesdk)
+[Гайд для команды Frontend](https://drive.google.com/file/d/182SEIS6hB2XNtIf73cnbXvNP2yV-BSPG/view?usp=drivesdk)
 
 [Чек-листы для проверки баг-
-репортов] (https://drive.google.com/file/d/1ZJBG7o8BPJAdy1fqsZwr_x9mK6WDrsrs/view?usp=drivesdk)
+репортов](https://drive.google.com/file/d/1ZJBG7o8BPJAdy1fqsZwr_x9mK6WDrsrs/view?usp=drivesdk)
  
 [Чек-лист для проверки тест-
-плана] https://drive.google.com/file/d/15u-RbGFplNp6MEMHhvOVmAn7IGA4NMF5/view?usp=drivesdk)
+плана]https://drive.google.com/file/d/15u-RbGFplNp6MEMHhvOVmAn7IGA4NMF5/view?usp=drivesdk)
 
 ## О проекте:
 **Проект: Онлайн-платформа объединяющая графических дизайнеров, веб-дизайнеров, иллюстраторов и 3D-визуализаторов.**
