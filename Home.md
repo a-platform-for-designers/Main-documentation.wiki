@@ -24,7 +24,7 @@
 репортов](https://drive.google.com/file/d/1ZJBG7o8BPJAdy1fqsZwr_x9mK6WDrsrs/view?usp=drivesdk)
  
 [Чек-лист для проверки тест-
-плана]https://drive.google.com/file/d/15u-RbGFplNp6MEMHhvOVmAn7IGA4NMF5/view?usp=drivesdk)
+плана](https://drive.google.com/file/d/15u-RbGFplNp6MEMHhvOVmAn7IGA4NMF5/view?usp=drivesdk)
 
 ## О проекте:
 **Проект: Онлайн-платформа объединяющая графических дизайнеров, веб-дизайнеров, иллюстраторов и 3D-визуализаторов.**
