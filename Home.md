@@ -26,6 +26,10 @@
 [Чек-лист для проверки тест-
 плана](https://drive.google.com/file/d/15u-RbGFplNp6MEMHhvOVmAn7IGA4NMF5/view?usp=drivesdk)
 
+[Гайд для команды дизайна](https://drive.google.com/file/d/1hZ9htdMltAXVGl1NdtSSRFJYA8kYWvun/view?usp=drivesdk)
+
+[Гайд для команды QA](https://drive.google.com/file/d/1P0_qsdylbrLJ2uCpt9LxxqQPShvMdEsi/view?usp=drivesdk)
+
 ## О проекте:
 **Проект: Онлайн-платформа объединяющая графических дизайнеров, веб-дизайнеров, иллюстраторов и 3D-визуализаторов.**
 
