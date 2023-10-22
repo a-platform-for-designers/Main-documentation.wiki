@@ -32,6 +32,8 @@
 [Гайд для команды QA](https://drive.google.com/file/d/1P0_qsdylbrLJ2uCpt9LxxqQPShvMdEsi/view?usp=drivesdk)
 
 ## О проекте:
+[История проекта](https://docs.google.com/document/d/18gE1uHu1H31539rpHNoIfIubFLQ274PpRgG7LPutzjo/edit)
+
 **Проект: Онлайн-платформа объединяющая графических дизайнеров, веб-дизайнеров, иллюстраторов и 3D-визуализаторов.**
 
 **💫 Ценность проекта:**
