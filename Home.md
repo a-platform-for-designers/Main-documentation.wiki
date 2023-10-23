@@ -8,6 +8,7 @@
 6. [Mind map]
 7. [Глоссарий](https://docs.google.com/document/d/17YEeqnjxFyqpCU8exatW4OQTyGUF_bMlJlfweUQu820/edit)
 8. [ТЗ](https://docs.google.com/document/d/1PPk7NduzIgNB-_PzttDXoS9LBtWD2IAbKeI4mOYu-Ps/edit)
+9. [Бизнес требования](https://docs.google.com/file/d/1iq8XeeU68ldHaaf4glsXtMHx4gOeRXsL/edit?usp=docslist_api&filetype=msword)
 
 ## Вебинары:
 [Вебинар по работе с GitHub для команды фронтенд](https://disk.yandex.ru/d/oE2q4dWzfOY87A)
