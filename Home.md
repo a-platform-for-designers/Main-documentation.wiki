@@ -21,7 +21,8 @@
 [Вебинар по Postman для SA](https://disk.yandex.ru/i/IphJiDoH4ruBEA)
 
 ## Чек-листы:
-[Гайд для команды Frontend](https://drive.google.com/file/d/182SEIS6hB2XNtIf73cnbXvNP2yV-BSPG/view?usp=drivesdk)
+[Гайд для команды backend] (https://drive.google.com/file/d/1PApSwXfzNWuVqfiq0ZukL57me76IjSBJ/view?usp=drivesdk)
+[Гайд для команды frontend](https://drive.google.com/file/d/182SEIS6hB2XNtIf73cnbXvNP2yV-BSPG/view?usp=drivesdk)
 
 [Чек-листы для проверки баг-
 репортов](https://drive.google.com/file/d/1ZJBG7o8BPJAdy1fqsZwr_x9mK6WDrsrs/view?usp=drivesdk)
