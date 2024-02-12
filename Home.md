@@ -12,7 +12,7 @@
 10. [Таблицы для выпадающих списков](https://drive.google.com/drive/folders/1fyMCFywwwMtnP2qm7N8VoAvSPthtHFLW)
 11. [Варианты ошибок для ФОРМЫ РЕГИСТРАЦИИ](https://docs.google.com/document/d/1djqhVURdK-vFzcNCZxJ9iP_KmujF6kky2RCCoORn6zI/edit)
 12. [Ограничения для полей ФОРМЫ РЕГИСТРАЦИИ](https://docs.google.com/document/d/1WKAlKuyM7xhIFOC7kvV-czA2AdDLPIe42NAHxsIErt4/edit)
-
+13. [ТЗ на Авторизацию через VK ID SDK](https://docs.google.com/document/d/1GrEvUH3pCImRU2D3uTN2kRHfKgWEF8ptczl7OGVOyk8/edit) 
 ## Вебинары:
 [Вебинар по работе с GitHub для команды фронтенд](https://disk.yandex.ru/d/oE2q4dWzfOY87A)
 
